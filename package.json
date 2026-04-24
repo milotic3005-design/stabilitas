@@ -1,0 +1,17 @@
+{
+  "name": "stabilitas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "STABILITAS — IV drug compatibility checker (monorepo root)",
+  "scripts": {
+    "start:server": "npm start --prefix server",
+    "start:client": "npm start --prefix client",
+    "dev": "concurrently -n server,client -c blue,green \"npm run start:server\" \"npm run start:client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "db:schema": "npm run db:schema --prefix server",
+    "db:seed": "npm run db:seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
